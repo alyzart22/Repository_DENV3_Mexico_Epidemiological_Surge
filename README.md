@@ -40,9 +40,9 @@ Alejandro Sánchez-Flores<sup>6</sup>.
 
 | Directory | Description |
 |---|---|
-| [data/](./data/) | Epidemiological data, genomic metadata, sequence accession identifiers, multiple sequence alignments, phylogenetic trees, and lineage assignment results, subject to applicable data-sharing restrictions. |
-| [scripts/](./scripts/) | Python scripts used for data processing, genomic analyses, statistical analyses, and visualization. |
-| [supplementary/](./supplementary/) | Supplementary tables and figures associated with the manuscript. |
+| [data/](./Data/) | Epidemiological data, genomic metadata, sequence accession identifiers, multiple sequence alignments, phylogenetic trees, and lineage assignment results, subject to applicable data-sharing restrictions. |
+| [scripts/](./Scripts/) | Python scripts used for data processing, genomic analyses, statistical analyses, and visualization. |
+| [supplementary/](./Supplementary/) | Supplementary tables and figures associated with the manuscript. |
 
 ## Data availability
 
