@@ -4,7 +4,7 @@
 ![Virus](https://img.shields.io/badge/Virus-DENV3-blue)
 ![Country](https://img.shields.io/badge/Country-Mexico-green)
 ![Period](https://img.shields.io/badge/Study%20Period-2023--2024-lightgrey)
-![Code](https://img.shields.io/badge/Code-Python%20%7C%20R-blue)
+![Code](https://img.shields.io/badge/Code-Python-blue)
 
 ## Overview
 
@@ -30,19 +30,6 @@ Alejandro Sánchez-Flores<sup>6</sup>.
 
 <sup>#</sup> These authors contributed equally to this work.
 
-## Affiliations
-
-1. Posgrado en Ciencias Genómicas, Universidad Autónoma de la Ciudad de México, Ciudad de México, México.
-
-2. Departamento de Genética del Desarrollo y Fisiología Molecular, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Cuernavaca, Morelos, México.
-
-3. Programa Investigadoras e Investigadores por México, Secretaría de Ciencia, Humanidades, Tecnología e Innovación, Ciudad de México, México.
-
-4. Laboratorio Nacional de Vacunología y Virus Tropicales, Escuela Nacional de Ciencias Biológicas, Instituto Politécnico Nacional, Ciudad de México, México.
-
-5. Coordinación de Calidad de Insumos y Laboratorios Especializados, Instituto Mexicano del Seguro Social, Ciudad de México, México.
-
-6. Unidad Universitaria de Secuenciación Masiva y Bioinformática, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Cuernavaca, Morelos, México.
 
 ## Correspondence
 
@@ -54,7 +41,7 @@ Alejandro Sánchez-Flores<sup>6</sup>.
 | Directory | Description |
 |---|---|
 | [data/](./data/) | Epidemiological data, genomic metadata, sequence accession identifiers, multiple sequence alignments, phylogenetic trees, and lineage assignment results, subject to applicable data-sharing restrictions. |
-| [scripts/](./scripts/) | Python and R scripts used for data processing, genomic analyses, statistical analyses, and visualization. |
+| [scripts/](./scripts/) | Python scripts used for data processing, genomic analyses, statistical analyses, and visualization. |
 | [supplementary/](./supplementary/) | Supplementary tables and figures associated with the manuscript. |
 
 ## Data availability
@@ -63,39 +50,13 @@ Genomic sequences used in this study are available through their respective sequ
 
 The `data/` directory is intended to provide sequence accession identifiers, epidemiological data, genomic analysis files, and other resources supporting the analyses described in the manuscript.
 
-GISAID-derived data are subject to the GISAID Database Access Agreement. Materials that cannot be publicly redistributed will be referenced through accession identifiers and data retrieval instructions, in accordance with the applicable terms of use.
 
 ## Code availability
 
-Python and R scripts used in the computational analyses are organized in the `scripts/` directory.
+Python scripts used in the computational analyses are organized in the `scripts/` directory.
 
 Software versions, reference datasets, execution parameters, and computational dependencies will be documented to facilitate reproducibility.
 
-## Software and computational tools
-
-| Software | Version | Purpose |
-|---|---|---|
-| Python | TBD | Data processing and genomic analyses |
-| R | TBD | Statistical analyses and visualization |
-| Nextclade | TBD | Genotype and lineage assignment |
-| Nextclade DENV3 dataset | TBD | Reference dataset for lineage classification |
-| MAFFT | TBD | Multiple sequence alignment |
-| IQ-TREE | TBD | Phylogenetic reconstruction |
-
-## Supplementary materials
-
-Supplementary materials associated with the manuscript are organized in the `supplementary/` directory.
-
-| Material | Description |
-|---|---|
-| Table S1 | Supplementary Table S1 |
-| Figure S1 | Supplementary Figure S1 |
-
-## Acknowledgments
-
-We acknowledge the originating and submitting laboratories responsible for generating and sharing the genomic sequence data used in this study.
-
-We also acknowledge the researchers, institutions, and public health authorities contributing to dengue genomic and epidemiological surveillance.
 
 ## Manuscript information
 
@@ -118,3 +79,7 @@ with dengue virus 3III_B.3.2.
 **Article DOI:** Pending publication.
 
 **Repository DOI:** Pending assignment.
+
+## Acknowledgments
+
+We gratefully acknowledge the Consorcio Mexicano de Vigilancia Genómica (CoViGen-Mex) and the authors from the originating laboratories responsible for obtaining the specimens and the submitting laboratories from which genetic sequence data were generated and shared via the GISAID initiative, which are available at https://doi.org/10.55876/gis8.261007dx, and https://doi.org/10.55876/gis8.261009gd. We appreciate the computer assistance provided by Jerome Verleyen, and Juan Manuel Hurtado. 
