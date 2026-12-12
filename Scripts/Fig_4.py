@@ -23,6 +23,7 @@ from matplotlib.textpath import TextPath
 #
 # Ejecutar:
 # python Fig_dengue_4.py
+# environment env_dengue.yml
 #
 # ============================================================
 

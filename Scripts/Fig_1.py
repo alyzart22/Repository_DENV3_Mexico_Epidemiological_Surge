@@ -36,7 +36,7 @@ from matplotlib.colors import LinearSegmentedColormap
 #
 # Ejecutar:
 # python Fig_articulu_Denv3_v6.py
-#
+# environment env_dengue.yml
 # ============================================================
 
 
